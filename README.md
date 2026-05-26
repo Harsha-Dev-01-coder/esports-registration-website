@@ -1,4 +1,4 @@
-# 🎮 Esports Tournament Registration Website
+# Esports Tournament Registration Website
 
 A beginner-friendly HTML project built to practice forms, tables, media embedding, and semantic HTML structure.
 
@@ -6,7 +6,7 @@ This project simulates a real esports tournament registration website where play
 
 ---
 
-# 🚀 Features
+# Features
 
 - Semantic HTML structure
 - Tournament registration form
@@ -18,13 +18,13 @@ This project simulates a real esports tournament registration website where play
 
 ---
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 - HTML5
 
 ---
 
-# 📚 Concepts Practiced
+# Concepts Practiced
 
 This project helped me practice:
 
@@ -37,7 +37,7 @@ This project helped me practice:
 
 ---
 
-# 🧩 Sections Included
+# Sections Included
 
 - Header
 - Navigation Bar
@@ -50,7 +50,7 @@ This project helped me practice:
 
 ---
 
-# 🎯 Project Goal
+# Project Goal
 
 The goal of this project was to improve my HTML skills by building a structured real-world style webpage instead of only watching tutorials.
 
@@ -66,6 +66,12 @@ The goal of this project was to improve my HTML skills by building a structured 
 
 ---
 
-# 📌 Author
+# Author
 
 Made by champ!!
+
+---
+
+# Live Demo
+
+https://harsha-dev-01-coder.github.io/esports-registration-website/
